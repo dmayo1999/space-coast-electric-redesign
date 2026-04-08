@@ -1,0 +1,17 @@
+/* =========================================
+   See README.md → Design Direction for:
+   - Color palette (hex codes)
+   - Typography (Google Font names)
+   - Spacing system
+   ========================================= */
+
+:root {
+  /* TODO: set from README.md Design Direction */
+  --color-primary: #000000;
+  --color-bg: #ffffff;
+  --font-body: sans-serif;
+  --font-display: sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-body); color: var(--color-primary); background: var(--color-bg); }
